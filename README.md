@@ -86,6 +86,9 @@ Nederlands: AI afbeelding maken, AI plaatjes genereren, productfoto AI, beeld ge
 - [DiamondPaintingWinkel.nl shop advisor](https://diamondpaintingwinkel.nl/): Search diamond painting kits, get size and price advice for your own photo, shop info. No login. ([listing](https://github.com/smrht/diamondpaintingwinkel-mcp))
 - [AI Rechtshulp](https://ai-rechtshulp.nl/): Search Dutch and EU case law with ECLI sources and verify quotes against the judgment. ([listing](https://github.com/smrht/ai-rechtshulp-mcp))
 - [SamDesk Support](https://samdesk.nl/support/plugin/): Read your SamDesk support inbox, find customer agreements and draft replies. Read-only. ([listing](https://github.com/smrht/samdesk-support-mcp))
+- [Vignettenoostenrijk.nl](https://vignettenoostenrijk.nl/): Vignettes, tolls and Crit'Air for European road trips, answers in Dutch, live prices. No login. ([listing](https://github.com/smrht/vignettenoostenrijk-mcp))
+- [VignettaOnline.it](https://vignettaonline.it/): Vignettes, tolls and Crit'Air for European road trips, answers in Italian, live prices. No login. ([listing](https://github.com/smrht/vignettaonline-mcp))
+- [Vignette-Europe.fr](https://vignette-europe.fr/): Vignettes, tolls and Crit'Air for European road trips, answers in French, live prices. No login. ([listing](https://github.com/smrht/vignette-europe-mcp))
 
 ## Publisher
 
